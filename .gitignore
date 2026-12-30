@@ -1,0 +1,32 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Dataset
+imdb_reviews*.tsv
+
+# Modelos y embeddings generados
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+.cache/
+
+# Configuración local y credenciales
+.vscode/
+.env
+.env.*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
